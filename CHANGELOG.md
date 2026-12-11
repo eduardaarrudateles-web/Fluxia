@@ -13,6 +13,29 @@ Ao publicar, atualize também `APP_VERSION` e `CHANGELOG` no início do script d
 
 ### Correções
 
+## [6.0.0-prévia] - 2026-12-11
+
+### Novidades
+- Entrada refeita: Empresa tem só nome, funcionários e segmento. A área e o processo são escolhidos em Área e processo, no organograma e na arquitetura, depois de Organograma, Cadeia de valor e arquitetura e Cargos e funções.
+- Vários processos na mesma empresa: cada processo guarda o próprio fluxo, as validações e a proposta. Outras análises desta empresa lista os processos já analisados, com o botão Abrir.
+- O que a análise entrega: as entregas valem para todas as análises da empresa e ligam só as partes que usam.
+- Quadro por pessoa, em Cargos e funções: código, cargo, área, jornada, ausências, horas extras e salário de cada pessoa.
+- Dados de custos: encargos, adicional da hora extra, terceiros e DRE do mês de referência, com importação de planilha.
+- Números de hoje com as abas Por pessoa e FTE, Capacidade e gargalos, Atividades fora dos fluxos e Custos.
+- E agora?, no fim do Comparativo e proposta: seguir para a implantação deste processo ou analisar outro processo ou área.
+
+### Melhorias
+- Cada passo abre com o título, a descrição e as partes em cards numerados; o menu lateral mostra os 7 passos e os Materiais de apoio.
+- Entrevistas e documentos ficam com o processo em análise quando são enviados; o processo de cada um pode ser trocado na lista.
+- Turnos, sistemas, entrevistados e objetivo ficam guardados com cada processo.
+- Cargos sem entrevista mostra só os cargos da área, da área superior, das áreas irmãs e das raias do mapa.
+- O SIPOC saiu dos tipos de documento: o escopo do processo vem do DEIP.
+- A FLUX, assistente de IA, saiu do Fluxia: não há mais botão Pedir à FLUX, chave de API, pré-análise com IA nem perguntas geradas por IA. Os dados da análise não saem do navegador. A chave guardada por versões anteriores é apagada ao abrir.
+- O quadro Mudar o fluxo por texto saiu da validação do AS-IS e do TO-BE: o fluxo é editado pelo desenho, pela barra acima dele e pelas tabelas. O editor abre no Desenho guiado.
+- O roteiro da entrevista continua com Ajustar o roteiro, que entende pedidos simples sem IA.
+- Editor de fluxo: zoom no desenho (−, + e Ctrl + roda do mouse) e o botão Recolher painel, que dá a largura toda ao desenho.
+- O menu mostra só o nome Fluxia.
+
 ## [5.0.9] - 2026-12-02
 
 ### Novidades
